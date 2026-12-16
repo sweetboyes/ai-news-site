@@ -1,14 +1,24 @@
 {
-  "generated_at": "2026-12-15T19:11:52.375848Z",
+  "generated_at": "2026-12-16T11:31:33.916919Z",
   "news": [
     {
-      "date": "2026-12-15",
+      "date": "2026-12-16",
       "channel": "Anthropic News",
       "title": "The making of Claude Code",
       "background": "来自官方或可信公开页面的自动抓取条目；已记录原始来源，仍建议对关键数字和政策表述做人工复核。",
       "content": "The inside story of how Claude Code went from an internal CLI to Anthropic's coding agent, told by researchers, engineers and early users who built it.",
       "url": "https://www.anthropic.com/features/making-of-claude-code",
       "source": "Anthropic News",
+      "status": "official-source"
+    },
+    {
+      "date": "2026-12-16",
+      "channel": "百度智能云",
+      "title": "AI原生应用商店",
+      "background": "来自官方或可信公开页面的自动抓取条目；已记录原始来源，仍建议对关键数字和政策表述做人工复核。",
+      "content": "精选众多AI原生应用，依托前沿的大模型能力，为企业与优秀AI应用搭建桥梁，推动企业业务增长和创新发展",
+      "url": "https://qianfanmarket.baidu.com/",
+      "source": "百度智能云新闻",
       "status": "official-source"
     },
     {
@@ -19,16 +29,6 @@
       "content": "官方页面已更新，需人工复核具体变更内容。",
       "url": "https://console.bce.baidu.com/qualify/#/qualify/index",
       "source": "百度 AI 开放平台",
-      "status": "official-source"
-    },
-    {
-      "date": "2026-12-15",
-      "channel": "百度智能云",
-      "title": "AI原生应用商店",
-      "background": "来自官方或可信公开页面的自动抓取条目；已记录原始来源，仍建议对关键数字和政策表述做人工复核。",
-      "content": "精选众多AI原生应用，依托前沿的大模型能力，为企业与优秀AI应用搭建桥梁，推动企业业务增长和创新发展",
-      "url": "https://qianfanmarket.baidu.com/",
-      "source": "百度智能云新闻",
       "status": "official-source"
     },
     {
